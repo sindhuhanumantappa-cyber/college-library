@@ -76,3 +76,23 @@ footer { padding: 22px; text-align: center; color: #dce8f2; background: #102b4e;
   .hero-content { padding-top: 35px; }
   .about { padding: 26px; }
 }
+.book {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 450px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+.book h3 {
+    color: #193b65;
+}
+
+#search {
+    padding: 12px;
+    width: 80%;
+    max-width: 350px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}

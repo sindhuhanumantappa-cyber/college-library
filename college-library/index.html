@@ -35,11 +35,14 @@
       </div>
 
       <!-- Student 2 adds the book search and book list in this section. -->
-      <div class="empty-state" id="bookList">
-        <div class="book-icon">📖</div>
-        <h3>Book collection coming soon</h3>
-        <p>Our library team is adding the book list.</p>
-      </div>
+  <input
+    type="text"
+    id="search"
+    placeholder="Search books..."
+    onkeyup="searchBooks()"
+>
+
+<div id="bookList"></div>
     </section>
 
     <section class="about section" id="about">
@@ -52,5 +55,6 @@
   <footer>
     <p>© 2026 College Library · Student learning project</p>
   </footer>
+<script src="script.js"></script>
 </body>
 </html>
